@@ -1,0 +1,13 @@
+.myheaderstyle {
+    background-color: green;
+    color: skyblue;
+    font-family: Arial;
+    padding: 5px;
+}
+
+.mystyle {
+    background-color: blue;
+    color: pink;
+    font-family: Times New Roman;
+    padding: 10px;
+}
